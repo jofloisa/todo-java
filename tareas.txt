@@ -1,0 +1,2 @@
+1, Imprimir trabajos, false
+2, Hacer oficio en el cuarto, true
